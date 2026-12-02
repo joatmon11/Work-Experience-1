@@ -769,7 +769,8 @@ img {
     order: 0;
   }
 
-  .card-grid {
+  .card-grid,
+  .playbook-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -788,7 +789,8 @@ img {
     font-size: 34px;
   }
 
-  .card-grid {
+  .card-grid,
+  .playbook-grid {
     grid-template-columns: 1fr;
   }
 

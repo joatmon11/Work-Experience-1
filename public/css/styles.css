@@ -760,6 +760,9 @@ img {
     order: -1;
     width: 100%;
   }
+  .site-header--home .container {
+    flex-wrap: wrap;
+  }
 }
 
 @media (max-width: 768px) {
@@ -773,6 +776,11 @@ img {
 
   .section {
     padding: 64px 0;
+  }
+
+  .site-header--home .nav-links a {
+    padding: 0 8px;
+    font-size: 15px;
   }
 
   .feature-row {
@@ -800,9 +808,30 @@ img {
   }
 }
 
+@media (max-width: 650px) {
+  .site-header--home .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 0;
+  }
+  .site-header--home .nav-links .btn {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 540px) {
+  .site-header--home .nav-links a {
+    padding: 0 16px;
+  }
+}
+
 @media (max-width: 480px) {
   h1 {
     font-size: 34px;
+  }
+
+  .site-header--home .nav-links a {
+    padding: 0 10px;
   }
 
   .card-grid,

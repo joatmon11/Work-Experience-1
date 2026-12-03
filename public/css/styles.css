@@ -835,11 +835,6 @@ img {
   h1 {
     font-size: 34px;
   }
-
-  .site-header--home .nav-links a {
-    padding: 0 10px;
-  }
-
   .card-grid,
   .playbook-grid {
     grid-template-columns: 1fr;

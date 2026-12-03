@@ -763,6 +763,12 @@ img {
   .site-header--home .container {
     flex-wrap: wrap;
   }
+  .site-header--home nav {
+    width: 100%;
+  }
+  .site-header--home .nav-links {
+    justify-content: space-between;
+  }
 }
 
 @media (max-width: 768px) {

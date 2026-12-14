@@ -687,6 +687,10 @@ img {
   color: #b3261e;
 }
 
+.hp-field {
+  display: none;
+}
+
 .contact-aside {
   background: var(--white);
   border: 1px solid var(--line);

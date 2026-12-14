@@ -4,12 +4,21 @@ const { sendToSupport } = require('./support');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
+const MIN_SECONDS_ON_PAGE = 3;
 
 app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
 app.use(express.static(path.join(__dirname, '..', 'public'), { extensions: ['html'] }));
 
 app.post('/contact', (req, res) => {
+  const honeypotFilled = Boolean(req.body.website);
+  const seconds = req.body.secondsOnPage;
+  const tooFast = typeof seconds !== 'number' || seconds < MIN_SECONDS_ON_PAGE;
+
+  if (honeypotFilled || tooFast) {
+    return res.json({ ok: true });
+  }
+
   const name = (req.body.name || '').trim();
   const email = (req.body.email || '').trim();
   const message = (req.body.message || '').trim();
